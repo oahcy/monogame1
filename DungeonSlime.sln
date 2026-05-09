@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DungeonSlime", "DungeonSlime\DungeonSlime.csproj", "{AF6A5769-9341-479C-BCBA-1717F53F7083}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonoGameLibrary", "MonoGameLibrary\MonoGameLibrary.csproj", "{15A7D604-1115-4166-A2D1-56B9DE257ABD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF6A5769-9341-479C-BCBA-1717F53F7083}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF6A5769-9341-479C-BCBA-1717F53F7083}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF6A5769-9341-479C-BCBA-1717F53F7083}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF6A5769-9341-479C-BCBA-1717F53F7083}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15A7D604-1115-4166-A2D1-56B9DE257ABD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15A7D604-1115-4166-A2D1-56B9DE257ABD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15A7D604-1115-4166-A2D1-56B9DE257ABD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15A7D604-1115-4166-A2D1-56B9DE257ABD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,36 @@
+# Build outputs
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Visual Studio/MonoDevelop files
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.ipch
+.DS_Store
+.vs/
+.vscode/
+
+# MonoGame content pipeline
+Content/bin/
+Content/obj/
+*.mgcontent
+*.xnb
+
+# Build logs
+*.log
+
+# Application files
+*.exe
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+# OS files
+Thumbs.db
