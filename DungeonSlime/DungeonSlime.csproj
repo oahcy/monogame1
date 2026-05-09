@@ -1,7 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
 <ItemGroup>
-<!-- 显式包含所有 .cs 文件，防止默认行为被覆盖 -->
-<Compile Include="**/*.cs" />
 <!-- 额外包含所有 .csx 文件 -->
 <Compile Include="**/*.csx" />
 </ItemGroup>
@@ -11,7 +9,6 @@
     <RollForward>Major</RollForward>
     <PublishReadyToRun>false</PublishReadyToRun>
     <TieredCompilation>false</TieredCompilation>
-    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
   <PropertyGroup>
     <ApplicationManifest>app.manifest</ApplicationManifest>
